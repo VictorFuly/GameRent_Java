@@ -24,8 +24,8 @@ public class Client {
     }
 
     public void setCpf(String cpf) {
-        if (cpf == null) {
-            System.out.println("CPF vazio ou invalido.");
+        if (cpf == null || cpf.isBlank()) {
+            System.out.println("CPF empty or invalid.");
             return;
         }
         this.cpf = cpf;
@@ -56,8 +56,8 @@ public class Client {
     }
 
     public void setName(String name) {
-        if (name == null) {
-            System.out.println("Nome vazio ou invalido.");
+        if (name == null || name.isBlank()) {
+            System.out.println("Name empty or invalid.");
             return;
         }
         this.name = name;
@@ -68,8 +68,8 @@ public class Client {
     }
 
     public void setEmail(String email) {
-        if (email == null) {
-            System.out.println("Email vazio ou invalido.");
+        if (email == null || email.isBlank()) {
+            System.out.println("Email empty or invalid.");
             return;
         }
         this.email = email;
@@ -81,7 +81,7 @@ public class Client {
 
     public void setPhone(int phone) {
         if (phone <= 0) {
-            System.out.println("Telefone invalido");
+            System.out.println("Phone empty or invalid.");
             return;
         }
         this.phone = phone;

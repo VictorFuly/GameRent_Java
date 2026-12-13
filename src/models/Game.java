@@ -1,40 +1,45 @@
 package models;
 
+import com.sun.security.jgss.GSSUtil;
+
 public class Game {
+    private byte id;
     private String name;
-    private String[] platforms;
+    private String platform;
     private String gender;
     private int year;
+    private boolean isRented = false;
 
-    public Game(String name, int year) {
-        this.name = name;
-        this.year = year;
+    public Game(String name, String platform, String gender) {
+        setName(name);
+        setPlatform(platform);
+        setGender(gender);
     }
 
-    public Game(String name, int year, String gender) {
-        this(name, year);
-        this.gender = gender;
+    public Game(String name, String platform, String gender, int year) {
+        this(name, platform, gender);
+        setYear(year);
     }
 
-    public Game(String name, int year, String gender, String[] platforms) {
-        this(name, year, gender);
-        this.platforms = platforms;
-    }
+
 
     public void print() {
         System.out.println("Name: " + this.name);
         System.out.println("Platforms: ");
-        if (this.platforms != null) {
-            for (String platformArray : this.platforms) {
-                System.out.println("- " + platformArray);
-            }
-        }
-        System.out.println("Year: " + this.year);
         System.out.println("Gender: " + this.gender);
+        if (year != 0) {
+            System.out.println("Year: " + this.year);
+        }
+        if (this.isRented == false) {
+            System.out.println("Availabe: YES");
+        } else {
+            System.out.println("Available: NO");
+        }
+
     }
 
     public void setName(String name) {
-        if (name == null) {
+        if (name == null || name.isBlank()) {
             System.out.println("Game Name Empty.");
             return;
         }
@@ -45,16 +50,16 @@ public class Game {
         return this.name;
     }
 
-    public void setPlatforms(String[] platforms) {
-        if (platforms == null) {
+    public void setPlatform(String platform) {
+        if (platform == null || platform.isBlank()) {
             System.out.println("Game Platforms Empty.");
             return;
         }
-        this.platforms = platforms;
+        this.platform = platform;
     }
 
-    public String[] getPlatforms() {
-        return this.platforms;
+    public String getPlatform() {
+        return this.platform;
     }
 
     public void setYear(int year) {
@@ -74,10 +79,18 @@ public class Game {
     }
 
     public void setGender(String gender) {
-        if (gender == null) {
+        if (gender == null || gender.isBlank()) {
             System.out.println("Game Gender Empty.");
             return;
         }
         this.gender = gender;
+    }
+
+    public boolean isRented() {
+        return isRented;
+    }
+
+    public void setRented() {
+        isRented = true;
     }
 }

@@ -9,7 +9,9 @@ public class Main {
         System.out.println("-------");
         client02.print();
         System.out.println("----------");
-        System.out.println(client01.getId());
-        System.out.println(client02.getId());
+        Game game01 = new Game("Shadow of The Colossus", "PS2", "Adventure");
+        game01.print();
+        game01.setRented();
+        game01.print();
     }
 }
