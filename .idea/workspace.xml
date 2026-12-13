@@ -5,15 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8b523b28-51c3-4ee2-8e6e-f3ac0f9a1a54" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/dictionaries" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/discord.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/GameRent.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/domain/Client.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/Client.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/domain/Game.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/models/Game.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,84 +27,90 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.1901229494678466E-125" />
-      <entry key="MS500" value="1.2018061365346855E-25" />
-      <entry key="S2" value="9.852241241488651E-7" />
-      <entry key="S5" value="0.007725323705526357" />
-      <entry key="S10" value="0.1868790443138662" />
-      <entry key="S30" value="2.166006151273264" />
-      <entry key="S60" value="5.37773649327063" />
-      <entry key="M2" value="12.315079095236962" />
-      <entry key="M5" value="29.48600086619576" />
-      <entry key="M10" value="43.796059147747386" />
-      <entry key="M15" value="50.629448898432244" />
-      <entry key="M30" value="59.10634389488148" />
-      <entry key="H1" value="69.97509388582354" />
-      <entry key="H2" value="102.57728740441448" />
-      <entry key="H4" value="155.2426104694904" />
-      <entry key="D1" value="251.71001021150454" />
-      <entry key="W1" value="276.548079297809" />
+      <entry key="MS100" value="6.160883118960171E-12" />
+      <entry key="MS500" value="0.005890339817485449" />
+      <entry key="S2" value="0.38814232516885755" />
+      <entry key="S5" value="1.0182759948222138" />
+      <entry key="S10" value="1.5326602886260257" />
+      <entry key="S30" value="3.560985909749006" />
+      <entry key="S60" value="6.503842413919424" />
+      <entry key="M2" value="12.504290712016157" />
+      <entry key="M5" value="38.32744769405671" />
+      <entry key="M10" value="91.59544498891897" />
+      <entry key="M15" value="133.51802661386037" />
+      <entry key="M30" value="203.25722712892653" />
+      <entry key="H1" value="259.1691632430628" />
+      <entry key="H2" value="317.2534065547947" />
+      <entry key="H4" value="384.74964401755756" />
+      <entry key="D1" value="499.51578601386075" />
+      <entry key="W1" value="528.759164698146" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000001443835806" />
-      <entry key="S5" value="1.0026771467652438" />
-      <entry key="S10" value="1.0782898346672896" />
-      <entry key="S30" value="1.9031074231945182" />
-      <entry key="S60" value="3.364009285367149" />
-      <entry key="M2" value="6.6018356002797685" />
-      <entry key="M5" value="13.405075053646048" />
-      <entry key="M10" value="18.281466509731874" />
-      <entry key="M15" value="20.461856358056675" />
-      <entry key="M30" value="23.063596498704875" />
-      <entry key="H1" value="26.098809113692237" />
-      <entry key="H2" value="34.538144174462985" />
-      <entry key="H4" value="47.820205258742014" />
-      <entry key="D1" value="71.77941554765812" />
-      <entry key="W1" value="77.90375454598698" />
+      <entry key="MS500" value="1.000017430820417" />
+      <entry key="S2" value="1.064614421544774" />
+      <entry key="S5" value="1.3345006405096824" />
+      <entry key="S10" value="1.595454640196588" />
+      <entry key="S30" value="2.283828194609434" />
+      <entry key="S60" value="3.1374896494288778" />
+      <entry key="M2" value="4.733011204511701" />
+      <entry key="M5" value="9.35506146051021" />
+      <entry key="M10" value="16.281266856559714" />
+      <entry key="M15" value="21.776421797181726" />
+      <entry key="M30" value="31.417220480028345" />
+      <entry key="H1" value="40.063861006926246" />
+      <entry key="H2" value="51.57224587267354" />
+      <entry key="H4" value="66.79741210142491" />
+      <entry key="D1" value="93.79847991626283" />
+      <entry key="W1" value="100.75223220628324" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.007976657232087448" />
-      <entry key="MS500" value="0.3805083452098395" />
-      <entry key="S2" value="0.7854009189081839" />
-      <entry key="S5" value="0.9162753354755613" />
-      <entry key="S10" value="1.1897859152902521" />
-      <entry key="S30" value="3.9362384942348942" />
-      <entry key="S60" value="8.601482010346114" />
-      <entry key="M2" value="18.786583331483833" />
-      <entry key="M5" value="42.7895110018525" />
-      <entry key="M10" value="62.007559577727676" />
-      <entry key="M15" value="71.03867995457428" />
-      <entry key="M30" value="82.13994005277127" />
-      <entry key="H1" value="96.0563217387823" />
-      <entry key="H2" value="137.10252558655088" />
-      <entry key="H4" value="203.0530058337112" />
-      <entry key="D1" value="323.4867629931656" />
-      <entry key="W1" value="354.4514156090862" />
+      <entry key="MS100" value="2.3677721582327102E-7" />
+      <entry key="MS500" value="0.05297323932003087" />
+      <entry key="S2" value="0.876481238352391" />
+      <entry key="S5" value="2.009363344641093" />
+      <entry key="S10" value="2.9005293343757472" />
+      <entry key="S30" value="5.677364845978097" />
+      <entry key="S60" value="9.492155987001782" />
+      <entry key="M2" value="17.10581259340149" />
+      <entry key="M5" value="47.576279164090806" />
+      <entry key="M10" value="107.78792541070042" />
+      <entry key="M15" value="155.21724388139356" />
+      <entry key="M30" value="234.62039941365873" />
+      <entry key="H1" value="299.19895700554275" />
+      <entry key="H2" value="368.8033711036393" />
+      <entry key="H4" value="451.5321945223698" />
+      <entry key="D1" value="593.3106521412137" />
+      <entry key="W1" value="629.5108382698952" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0
 }</component>
   <component name="ProjectId" id="3NFPfQXrYbiHMvrf96xsISEo4fP" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "Application.Main.executor": "Run",
+    "Application.Main.executor": "Debug",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "E:/estudos/cursos/curso-java/GameRent",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "onboarding.tips.debug.path": "E:/estudos/cursos/curso-java/GameRent/src/Main.java",
@@ -150,5 +151,52 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
+          <line>5</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/models/Client.java</url>
+          <line>9</line>
+          <properties class="models.Client" method="&lt;init&gt;">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/models/Client.java</url>
+          <line>68</line>
+          <properties class="models.Client" method="setEmail">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="8" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/models/Client.java</url>
+          <line>25</line>
+          <properties class="models.Client" method="setCpf">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="9" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/models/Client.java</url>
+          <line>56</line>
+          <properties class="models.Client" method="setName">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="10" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

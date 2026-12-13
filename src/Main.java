@@ -1,21 +1,15 @@
-import domain.Client;
-import domain.Game;
+import models.Client;
+import models.Game;
 
 public class Main {
     public static void main(String[] args) {
-        Game game01 = new Game("Shadow of The Colossus",2005);
-        game01.setPlatforms(new String[]{"PS2"});
-        Game game02 = new Game("Katamary Damacy", 2004, "Adventure");
-        game02.setPlatforms(new String[]{"Ps2", "PC", "Nintendo Switch"});
-
-        game01.print();
-        System.out.println("________________________");
-        game02.print();
-
-
-        System.out.println("______________________");
-
-        Client client01 = new Client("Leonardo", "leozinGamer@gmail.com", 987656655);
+        Client client01 = new Client("Victor Hugo", "345.534.777-31", 976534223);
+        Client client02 = new Client("Ana Maria", "675.432.123-25", 855745673, "anamaria@gmail.com");
         client01.print();
+        System.out.println("-------");
+        client02.print();
+        System.out.println("----------");
+        System.out.println(client01.getId());
+        System.out.println(client02.getId());
     }
 }
