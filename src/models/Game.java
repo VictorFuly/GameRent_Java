@@ -3,13 +3,14 @@ package models;
 import com.sun.security.jgss.GSSUtil;
 
 public class Game {
-    private byte id;
     private String name;
     private String platform;
-    private String gender;
+    private String genre;
     private int year;
     private boolean isRented = false;
 
+
+    // Constructor
     public Game(String name, String platform, String gender) {
         setName(name);
         setPlatform(platform);
@@ -21,76 +22,76 @@ public class Game {
         setYear(year);
     }
 
-
-
-    public void print() {
+    // Object Methods
+    public void displayDetails() {
         System.out.println("Name: " + this.name);
-        System.out.println("Platforms: ");
-        System.out.println("Gender: " + this.gender);
+        System.out.println("Platform: " + this.platform);
+        System.out.println("Genre: " + this.genre);
         if (year != 0) {
             System.out.println("Year: " + this.year);
+        } else {
+            System.out.println("Year: not registered.");
         }
-        if (this.isRented == false) {
-            System.out.println("Availabe: YES");
+        if (!this.isRented) {
+            System.out.println("Available: YES");
         } else {
             System.out.println("Available: NO");
         }
 
     }
 
-    public void setName(String name) {
-        if (name == null || name.isBlank()) {
-            System.out.println("Game Name Empty.");
-            return;
-        }
-        this.name = name;
-    }
 
+    // Object Setters and Getters
     public String getName() {
         return this.name;
     }
 
-    public void setPlatform(String platform) {
-        if (platform == null || platform.isBlank()) {
-            System.out.println("Game Platforms Empty.");
+    public void setName(String name) {
+        if (name == null || name.isBlank()) {
+            System.out.println("Game Name Empty.");
+            System.out.println("Register Failed!");
             return;
         }
-        this.platform = platform;
+        this.name = name;
     }
 
     public String getPlatform() {
         return this.platform;
     }
 
-    public void setYear(int year) {
-        if (year < 0) {
-            System.out.println("Game Year Invalid.");
+    public void setPlatform(String platform) {
+        if (platform == null || platform.isBlank()) {
+            System.out.println("Game Platform Empty.");
+            System.out.println("Register Failed!");
             return;
         }
-        this.year = year;
+        this.platform = platform;
     }
 
     public int getYear() {
         return this.year;
     }
 
-    public String getGender() {
-        return gender;
-    }
-
-    public void setGender(String gender) {
-        if (gender == null || gender.isBlank()) {
-            System.out.println("Game Gender Empty.");
+    public void setYear(int year) {
+        if (year <= 0) {
+            System.out.println("Game Year Invalid.");
+            System.out.println("Register Failed!");
             return;
         }
-        this.gender = gender;
+        this.year = year;
     }
 
-    public boolean isRented() {
-        return isRented;
+    public String getGender() {
+        return genre;
     }
 
-    public void setRented() {
-        isRented = true;
+    public void setGender(String genre) {
+        if (genre == null || genre.isBlank()) {
+            System.out.println("Game Genre Empty.");
+            System.out.println("Register Failed!");
+            return;
+        }
+        this.genre = genre;
     }
+
 }

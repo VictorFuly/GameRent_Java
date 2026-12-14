@@ -1,14 +1,13 @@
 package models;
 
 public class Client {
-    private byte id;
     private String name;
     private String email;
     private String cpf;
     private int phone;
 
+    // Constructor Client Area
     public Client(String name, String cpf,int phone) {
-        setId();
         setName(name);
         setCpf(cpf);
         setPhone(phone);
@@ -19,6 +18,19 @@ public class Client {
         setEmail(email);
     }
 
+    // method print Client Data
+    public void print() {
+        System.out.println("Name: " + this.name);
+        System.out.println("Cpf: " + this.cpf);
+        System.out.println("Phone: " + this.phone);
+        if (this.email == null) {
+            System.out.println("Email: Not Registered.");
+        } else {
+            System.out.println("Email: " + this.email);
+        }
+    }
+
+    // Setters and Getter methods
     public String getCpf() {
         return cpf;
     }
@@ -29,26 +41,6 @@ public class Client {
             return;
         }
         this.cpf = cpf;
-    }
-
-    private void setId() {
-        ++this.id;
-        this.id = this.id;
-    }
-
-    public byte getId() {
-        return this.id;
-    }
-
-    public void print() {
-        System.out.println("Name: " + this.name);
-        System.out.println("Cpf: " + this.cpf);
-        System.out.println("Phone: " + this.phone);
-        if (this.email == null) {
-            System.out.println("Email: Not Registered.");
-        } else {
-            System.out.println("Email: " + this.email);
-        }
     }
 
     public String getName() {
@@ -86,5 +78,4 @@ public class Client {
         }
         this.phone = phone;
     }
-
 }
