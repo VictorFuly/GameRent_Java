@@ -1,13 +1,11 @@
 package models;
 
-import com.sun.security.jgss.GSSUtil;
-
 public class Game {
     private String name;
     private String platform;
     private String genre;
     private int year;
-    private boolean isRented = false;
+    private boolean canRent = false;
 
 
     // Constructor
@@ -22,17 +20,18 @@ public class Game {
         setYear(year);
     }
 
+
     // Object Methods
     public void displayDetails() {
-        System.out.println("Name: " + this.name);
-        System.out.println("Platform: " + this.platform);
-        System.out.println("Genre: " + this.genre);
+        System.out.println("Name: " + name);
+        System.out.println("Platform: " + platform);
+        System.out.println("Genre: " + genre);
         if (year != 0) {
-            System.out.println("Year: " + this.year);
+            System.out.println("Year: " + year);
         } else {
             System.out.println("Year: not registered.");
         }
-        if (!this.isRented) {
+        if (!this.canRent) {
             System.out.println("Available: YES");
         } else {
             System.out.println("Available: NO");
@@ -43,7 +42,7 @@ public class Game {
 
     // Object Setters and Getters
     public String getName() {
-        return this.name;
+        return name;
     }
 
     public void setName(String name) {
@@ -56,7 +55,7 @@ public class Game {
     }
 
     public String getPlatform() {
-        return this.platform;
+        return platform;
     }
 
     public void setPlatform(String platform) {
@@ -69,7 +68,7 @@ public class Game {
     }
 
     public int getYear() {
-        return this.year;
+        return year;
     }
 
     public void setYear(int year) {

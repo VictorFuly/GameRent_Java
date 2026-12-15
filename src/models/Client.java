@@ -19,14 +19,14 @@ public class Client {
     }
 
     // method print Client Data
-    public void print() {
-        System.out.println("Name: " + this.name);
-        System.out.println("Cpf: " + this.cpf);
-        System.out.println("Phone: " + this.phone);
-        if (this.email == null) {
+    public void displayDetails() {
+        System.out.println("Name: " + name);
+        System.out.println("Cpf: " + cpf);
+        System.out.println("Phone: " + phone);
+        if (email == null) {
             System.out.println("Email: Not Registered.");
         } else {
-            System.out.println("Email: " + this.email);
+            System.out.println("Email: " + email);
         }
     }
 
